@@ -1,10 +1,8 @@
 const express = require('express');
-// const healthRoutes = require('./health');
 
 const router = express.Router();
 
 // Mount routes
-// router.use('/health', healthRoutes);
 
 // Welcome route
 router.get('/', (req, res) => {
