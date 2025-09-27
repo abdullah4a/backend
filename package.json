@@ -4,17 +4,23 @@
   "description": "A professional Node.js backend application",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "dev": "node --watch src/index.js",
+    "start": "nodemon src/index.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": ["nodejs", "express", "backend", "api"],
+  "keywords": [
+    "nodejs",
+    "express",
+    "backend",
+    "api"
+  ],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
     "express": "^5.1.0",
-    "dotenv": "^16.3.1"
+    "mongodb": "^6.20.0",
+    "mongoose": "^8.18.2"
   },
   "devDependencies": {
     "nodemon": "^3.0.1"

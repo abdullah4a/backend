@@ -1,8 +1,9 @@
 const express = require('express');
-
+const taskRoutes = require('./taskRoute');
 const router = express.Router();
 
 // Mount routes
+router.use('/tasks', taskRoutes);
 
 // Welcome route
 router.get('/', (req, res) => {
